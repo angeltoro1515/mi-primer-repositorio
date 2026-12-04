@@ -26,7 +26,7 @@ metro_Caracas= {
         },
 
         "Capitolio": {
-            "estacion_siguiente":  ["La Hoyada"],
+            "estacion_siguiente": ["La Hoyada"],
             "tiempo_estimado":2
         },
 
